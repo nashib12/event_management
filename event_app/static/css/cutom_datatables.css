@@ -1,0 +1,127 @@
+/* ============================
+   GLOBAL FONT + BASE STYLES
+============================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.dataTables_wrapper {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px; /* Bigger base font */
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* ============================
+   TABLE HEADER
+============================ */
+.dataTables_wrapper table.dataTable thead th {
+    background-color: #fff;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-bottom: 2px solid #dee2e6;
+    padding: 12px;
+}
+
+/* ============================
+   TABLE BODY
+============================ */
+.dataTables_wrapper table.dataTable tbody td {
+    font-size: 1rem;
+    padding: 10px;
+}
+.dataTables_wrapper table.dataTable tbody tr:nth-child(even) {
+    background-color: #fff;
+}
+.dataTables_wrapper table.dataTable tbody tr:nth-child(odd) {
+    background-color: #fdfdfd;
+}
+.dataTables_wrapper table.dataTable tbody tr:hover {
+    background-color: #e9f2ff;
+}
+
+/* ============================
+   SEARCH FIELD
+============================ */
+.dataTables_wrapper .dataTables_filter {
+    margin-bottom: 1rem;
+}
+.dataTables_wrapper .dataTables_filter label {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #495057;
+}
+.dataTables_wrapper .dataTables_filter input {
+    font-size: 1.5rem;
+    border: 1px solid #ced4da;
+    border-radius: 50rem;
+    padding: 0.5rem 1rem;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+.dataTables_wrapper .dataTables_filter input:focus {    box-shadow: 0 0 0 0.25rem rgba(13,110,253,0.25);
+}
+
+/* ============================
+   ENTRIES DROPDOWN
+============================ */
+.dataTables_wrapper .dataTables_length label {
+    font-weight: 500;
+    color: #495057;
+    font-size: 1rem;
+}
+.dataTables_wrapper .dataTables_length .form-select {
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.5rem;
+    padding: 0.4rem 2rem 0.4rem 0.8rem;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+.dataTables_wrapper .dataTables_length .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13,110,253,0.25);
+}
+
+/* ============================
+   PAGINATION
+============================ */
+.dataTables_wrapper .dataTables_paginate {
+    margin-top: 1rem;
+}
+.dataTables_wrapper .dataTables_paginate .pagination {
+    gap: 0.25rem;
+}
+.dataTables_wrapper .dataTables_paginate .page-link {
+    font-size: 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: 0.6rem;
+    padding: 0.45rem 0.9rem;
+    color: #0d6efd;
+    background-color: #fff;
+    transition: all 0.2s ease;
+}
+.dataTables_wrapper .dataTables_paginate .page-link:hover {
+    background-color: #0d6efd;
+    color: #fff !important;
+    border-color: #0d6efd;
+}
+.dataTables_wrapper .dataTables_paginate .page-item.active .page-link {
+    background-color: #0d6efd;
+    color: #fff !important;
+    border-color: #0d6efd;
+}
+.dataTables_wrapper .dataTables_paginate .page-item.disabled .page-link {
+    background-color: #f8f9fa;
+    color: #adb5bd;
+    border-color: #dee2e6;
+}
+
+/* ============================
+   INFO TEXT
+============================ */
+.dataTables_wrapper .dataTables_info {
+    font-size: 0.95rem;
+    color: #6c757d;
+}

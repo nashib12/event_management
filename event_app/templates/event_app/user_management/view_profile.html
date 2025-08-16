@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}
+  Profile
+{% endblock title %}
+{% block content %}
+    <div class="container mt-3 d-flex flex-row justify-content-center">
+        <div class="row">
+            <h1 class="text-center text-decoration-underline fw-bold">Home</h1>
+            {% if messages %}
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                {% for message in messages %}
+                {{message}}
+                {% endfor %}
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+            {% endif %}
+            {% if profile %}
+            <div class="card mt-3 px-3 pt-4 pb-1 border border-dark border-3 rounded-4 card_shadow">
+                <img src="{{profile.profile_pic.url}}" class="card-img-top img-fluid rounded-4 profile_img" alt="Profile Picture"> 
+                <h3 class="card-header fw-bold">{{user.first_name}} {{user.last_name}}</h3>
+                <div class="card-body">
+                <h5 class="card-title"><strong class="text-decoration-underline">Username:</strong> {{profile.name}}</h5>
+                <p class="card-text">
+                    <ul class="list-group list-group-flush fs-5">
+                        <li class="list-group-item"><strong>Address:</strong> {{profile.address}}</li>
+                        <li class="list-group-item"><strong>Contact:</strong> {{profile.contact}}</li>
+                        <li class="list-group-item"><strong>Email:</strong> {{user.email}}</li>
+                        <li class="list-group-item"><strong>Employed at:</strong> {{user.venue}}</li>
+                    </ul>
+                </p>
+                    <div class="d-flex flex-row justify-content-center mt-2 mx-auto gap-4">
+                    <a href="{% url 'update-profile' user.id %}"><button class="btn btn-lg btn-light border border-3 border-dark rounded-3 mt-4 btn-outline-dark">Update Profile</button></a>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+{% endblock content %}

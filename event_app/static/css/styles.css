@@ -1,0 +1,188 @@
+:root{
+    --font_family : "Google Sans Code", monospace;
+    --theme_color :  green;
+}
+
+*{
+    font-family: var(--font_family);
+}
+
+/*Create a invsible space between navbar and rest of the body 
+While using fixed top navbar. Height value can be optional*/
+html, body {
+  height: 100%;
+}
+
+body::before {
+  display: block;
+  content: "";
+  height: 85px;
+}
+
+body {
+  background: whitesmoke;
+  font-family: "Playfair Display", serif;
+  color: #222;
+}
+
+.navbar_background{
+    background-color: black;
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.nav-menu a:hover{
+    transform: scale(1.5);
+}
+
+.selected_link{
+    transform: scale(1.35);
+}
+
+.registration{
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.custom-width{
+    width: 500px;
+}
+
+.card_shadow{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.profile_img{
+    height: 45vh;
+    width: auto;
+}
+
+.profile_img:hover{
+    transform: scale(0.96);
+}
+/* Hero */
+.hero-section{ 
+    min-height: 60vh; 
+}
+
+.hero-img { 
+    max-height: 70vh; 
+    object-fit: cover; 
+    display: block; 
+}
+.hero-overlay { 
+    position: absolute; 
+    inset: 0; 
+    background: rgba(0,0,0,.45); 
+}
+.text-shadow { 
+    text-shadow: 0 4px 16px rgba(0,0,0,.5); 
+}
+.hero-title{
+    font-size: 7.8rem;
+    letter-spacing: 0.25rem;
+    color: whitesmoke;
+    opacity: 0.7;
+}
+
+.hero-title:hover{
+    cursor: pointer;
+}
+
+.hero-text{
+    font-size: 1.6rem;
+}
+
+
+.hero-button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid whitesmoke;
+  border-radius: 4px;
+  transition: all 0.2s ease-in;
+  position: relative;
+  overflow: hidden;
+  font-size: 24px;
+  cursor: pointer;
+  color: whitesmoke;
+  z-index: 1;
+  opacity: 0.8;
+}
+
+.hero-button:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) scaleY(1) scaleX(1.25);
+  top: 100%;
+  width: 140%;
+  height: 180%;
+  background-color: rgba(0, 0, 0, 0.05);
+  border-radius: 50%;
+  display: block;
+  transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+  z-index: -1;
+}
+
+.hero-button:after {
+  content: "";
+  position: absolute;
+  left: 55%;
+  transform: translateX(-50%) scaleY(1) scaleX(1.45);
+  top: 180%;
+  width: 160%;
+  height: 190%;
+  background-color: #39bda7;
+  border-radius: 50%;
+  display: block;
+  transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+  z-index: -1;
+}
+
+.hero-button:hover {
+  color: #ffffff;
+  border: 1px solid #39bda7;
+}
+
+.hero-button:hover:before {
+  top: -35%;
+  background-color: #39bda7;
+  transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+}
+
+.hero-button:hover:after {
+  top: -45%;
+  background-color: #39bda7;
+  transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+}
+
+.section-title{
+    font-size: 3.4rem;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.about-section{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.about-img{
+    height: 60vh;
+    width: auto;
+    margin-left: 55px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.section-text{
+    line-height: 2.35rem;
+    text-align: justify;
+    font-size: 24px;
+}
+
+/* Cards */
+.card { border: none; border-radius: 24px; }
+.card .card-img-top { border-radius: 32px; }
+.card.lift { transition: transform .15s ease, box-shadow .15s ease; }
+.card.lift:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+
+.pagination{
+box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}

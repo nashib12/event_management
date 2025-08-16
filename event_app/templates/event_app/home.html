@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}
+  Home
+{% endblock title %}
+{% block content %}
+  {% if messages %}
+    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+      {% for message in messages %}
+        {{message}}
+      {% endfor %}
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  {% endif %}
+  <!-- Hero -->
+  <section class="position-relative hero-section">
+    <img src="../../static/img/hero-img.jpeg" class="w-100 hero-img" alt="Hero placeholder">
+    <div class="hero-overlay d-flex flex-column justify-content-center align-items-center text-center p-4">
+      <h1 class="display-4 fw-bold text-white text-shadow hero-title">Event&nbsp;Management</h1>
+      <p class="lead text-white-50 mb-4 hero-text">Discover and book events happening now and upcoming at top venues.</p>
+      <a href="{% url 'event' %}" class="text-decoration-none hero-button"><i class="fa-regular fa-calendar-check me-2"></i>&nbsp;View Events</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="py-5 bg-white">
+    <div class="container-fluid p-5 mt-2 mx-4 about-section">
+      <div class="d-flex flex-row justify-content-between align-items-center">
+        <div class="col-lg-5">
+          <h2 class="section-title">About Us</h2>
+          <p class="mt-2 mb-3 section-text">Welcome to EventHub, your one-stop platform for discovering, planning, and managing events effortlessly. From stunning venues to exciting activities, we connect you with everything you need to create memorable experiences. Whether you’re organizing a corporate gathering, wedding, or social celebration, our user-friendly interface and curated listings ensure seamless planning. Explore venues, compare options, and book with confidence—making every event extraordinary has never been easier!</p>
+          <a href="{% url 'about' %}" class="hero-button text-dark text-decoration-none border-dark">Learn More</a>
+        </div>
+        <div class="col-lg-7">
+          <img src="../../static/img/about-img.jpeg" class="img-fluid rounded-5 about-img" data-aos="flip-left" alt="About placeholder">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5">
+  <div class="container">
+    <h1 class="h3 mb-4">Contact Us</h1>
+    <div class="row g-4">
+      <!-- Left: Contact Info -->
+      <div class="col-lg-5">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Get in touch</h5>
+            <p class="text-muted">We'd love to hear from you. Reach us through any of the channels below.</p>
+            <div class="d-flex align-items-start mb-3">
+              <i class="fa-solid fa-location-dot me-3 mt-1"></i>
+              <div>
+                <strong>Address</strong>
+                <div>Some Street, Kathmandu 44600</div>
+              </div>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="fa-solid fa-envelope me-3 mt-1"></i>
+              <div>
+                <strong>Email</strong>
+                <div>nashibgurung46@gmail.com</div>
+              </div>
+            </div>
+            <div class="d-flex align-items-start mb-3">
+              <i class="fa-solid fa-phone me-3 mt-1"></i>
+              <div>
+                <strong>Phone</strong>
+                <div>+977-984-0700086</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="col-lg-7">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Send an Inquiry</h5>
+            <form method="post" novalidate>
+              {% csrf_token %}
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">First Name</label>
+                  <input type="text" class="form-control" name="first_name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Last Name</label>
+                  <input type="text" class="form-control" name="last_name" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" name="email" required>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Contact Number</label>
+                  <input type="tel" class="form-control" name="phone" required>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" rows="5" name="message" required></textarea>
+                </div>
+              </div>
+              <div class="d-grid d-sm-flex justify-content-sm-end mt-3">
+                <button class="hero-button text-dark text-decoration-none border-dark"><i class="fa-regular fa-paper-plane me-2"></i>&nbsp;Send Inquiry</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock content %}
